@@ -1,0 +1,11 @@
+.box {
+  display: flex;
+  flex-direction: column;
+}
+#notation {
+  /* background-color: red; */
+}
+#notation2 {
+  /* background-color: blue; */
+  margin-top: -100px;
+}

@@ -1,0 +1,17 @@
+{
+    "files.associations": {
+        "*.wxml": "wxml",
+        "*.cjson": "jsonc",
+        "*.wxss": "css",
+        "*.wxs": "javascript",
+        "ostream": "cpp",
+        "vector": "cpp",
+        "test.h": "c",
+        "stdio.h": "c",
+        "ffigen_app.h": "c",
+        "log.h": "c",
+        "algorithm": "c",
+        "__locale": "c"
+    },
+    "cmake.sourceDirectory": "/Users/liufei/Work/ffigen_app/src"
+}
